@@ -1,0 +1,187 @@
+{
+  "endAll": "Kết thúc tất cả",
+  "end": {
+    "title": "Kết thúc {name}?",
+    "body": "PID {pid}. Dữ liệu chưa lưu sẽ bị mất.",
+    "done": "Đã kết thúc {name}.",
+    "failed": "Không thể kết thúc {name}. {error}",
+    "error": {
+      "critical": "Đây là tiến trình hệ thống quan trọng. Kết thúc nó sẽ làm Windows gặp sự cố nên thao tác đã bị chặn.",
+      "criticalityUnknown": "Argus không thể kiểm tra đây có phải tiến trình hệ thống quan trọng hay không nên thao tác đã bị chặn."
+    }
+  },
+  "endGroup": {
+    "body": "Toàn bộ {count} tiến trình của {name} sẽ bị kết thúc. Dữ liệu chưa lưu sẽ bị mất.",
+    "done": "Đã kết thúc {count} tiến trình của {name}.",
+    "partial": "{error} ({count} chưa kết thúc)"
+  },
+  "endTree": {
+    "title": "Kết thúc cây tiến trình của {name}?",
+    "body": "PID {pid} và {count} tiến trình con sẽ bị kết thúc. Dữ liệu chưa lưu sẽ bị mất.",
+    "bodyAlone": "PID {pid} không có tiến trình con. Chỉ tiến trình này bị kết thúc.",
+    "done": "Đã kết thúc {count} tiến trình.",
+    "partial": "Đã kết thúc {count} tiến trình; {failed} không thể kết thúc (bị từ chối truy cập hoặc đã thoát).",
+    "unchecked": "Đã kết thúc {count} tiến trình; {failed} chưa kết thúc, bao gồm {unchecked} tiến trình chưa kiểm tra được mức độ quan trọng.",
+    "failed": "Không thể kết thúc cây tiến trình của {name}. {error}"
+  },
+  "priority": {
+    "confirmTitle": "Đặt {name} ở mức ưu tiên Thời gian thực?",
+    "confirmBody": "Tiến trình Thời gian thực chạy trước các tác vụ hệ thống. Nếu tiến trình chiếm toàn bộ thời gian bộ xử lý, chuột và bàn phím có thể ngừng phản hồi.",
+    "confirm": "Đặt Thời gian thực",
+    "failed": "Không thể thay đổi mức ưu tiên của {name}. {error}",
+    "downgraded": "Mức ưu tiên Thời gian thực cần quyền quản trị nên đã đặt thành Cao thay thế.",
+    "partial": "Đã thay đổi mức ưu tiên của {count} tiến trình; {failed} không thể thay đổi (bị từ chối truy cập hoặc đã thoát).",
+    "done": "Mức ưu tiên của {name} đã được đặt thành “{priority}”."
+  },
+  "ioPriority": {
+    "failed": "Không thể thay đổi mức ưu tiên I/O của {name}. {error}",
+    "partial": "Đã thay đổi mức ưu tiên I/O của {count} tiến trình; {failed} không thể thay đổi: {error}",
+    "done": "Mức ưu tiên I/O của {name} đã được đặt thành “{priority}”."
+  },
+  "memoryPriority": {
+    "failed": "Không thể thay đổi mức ưu tiên bộ nhớ của {name}. {error}",
+    "partial": "Đã thay đổi mức ưu tiên bộ nhớ của {count} tiến trình; {failed} không thể thay đổi: {error}",
+    "done": "Mức ưu tiên bộ nhớ của {name} đã được đặt thành “{priority}”."
+  },
+  "cpuSets": {
+    "failed": "Không thể thay đổi nhân CPU mà {name} chạy. {error}",
+    "partial": "Đã thay đổi nhân CPU của {count} tiến trình; {failed} không thể thay đổi: {error}",
+    "done": "Nhân CPU mặc định của {name} đã được đặt thành “{priority}”."
+  },
+  "efficiency": {
+    "on": {
+      "failed": "Không thể bật Chế độ tiết kiệm cho {name}. {error}",
+      "partial": "Đã bật Chế độ tiết kiệm cho {count} tiến trình; {failed} không thể thay đổi (bị từ chối truy cập hoặc đã thoát).",
+      "done": "Đã bật Chế độ tiết kiệm cho {name}."
+    },
+    "off": {
+      "failed": "Không thể tắt Chế độ tiết kiệm cho {name}. {error}",
+      "partial": "Đã tắt Chế độ tiết kiệm cho {count} tiến trình; {failed} không thể thay đổi (bị từ chối truy cập hoặc đã thoát).",
+      "done": "Đã tắt Chế độ tiết kiệm cho {name}."
+    }
+  },
+  "suspend": {
+    "title": "Tạm dừng {name}?",
+    "body": "PID {pid} sẽ ngừng chạy cho đến khi tiếp tục; cửa sổ của nó sẽ ngừng phản hồi và kết nối mạng có thể bị ngắt.",
+    "bodyGroup": "Toàn bộ {count} tiến trình của {name} sẽ ngừng chạy cho đến khi tiếp tục; cửa sổ của chúng sẽ ngừng phản hồi và kết nối mạng có thể bị ngắt.",
+    "confirm": "Tạm dừng",
+    "error": {
+      "refused": "Đây là tiến trình hệ thống, đã bị Windows đóng băng, hoặc việc tạm dừng nó sẽ làm màn hình hoặc Argus ngừng phản hồi.",
+      "critical": "{name} là tiến trình hệ thống quan trọng. Tạm dừng nó sẽ làm Windows ngừng phản hồi nên thao tác đã bị chặn.",
+      "stillSuspended": "{name} có thể vẫn đang bị tạm dừng: một số luồng không thể tiếp tục hoặc không đọc được trạng thái. Hãy thử lại."
+    },
+    "on": {
+      "failed": "Không thể tạm dừng {name}. {error}",
+      "partial": "Đã tạm dừng {count} tiến trình; {failed} không thể tạm dừng: {error}",
+      "done": "Đã tạm dừng {name}."
+    },
+    "off": {
+      "failed": "Không thể tiếp tục {name}. {error}",
+      "partial": "Đã tiếp tục {count} tiến trình; {failed} không thể tiếp tục: {error}",
+      "done": "Đã tiếp tục {name}."
+    }
+  },
+  "ruleScope": {
+    "title": "Thêm quy tắc cho mọi tiến trình có tên này?",
+    "body": "Quy tắc khớp theo tên tệp thực thi {name}. Quy tắc sẽ áp dụng cho tất cả tiến trình mang tên này trên mọi tiến trình chủ và đường dẫn cài đặt.",
+    "confirm": "Tiếp tục tới cài đặt quy tắc"
+  },
+  "copied": "Đã sao chép {what}.",
+  "staleProcess": "Thông tin phiên tiến trình đã cũ. Hãy làm mới và thử lại.",
+  "copyWhat": {
+    "path": "đường dẫn",
+    "name": "tên",
+    "windowTitle": "tiêu đề cửa sổ",
+    "imageName": "tên ảnh tiến trình",
+    "commandLine": "dòng lệnh",
+    "details": "chi tiết",
+    "version": "số phiên bản"
+  },
+  "dump": {
+    "writing": "Đang tạo tệp kết xuất bộ nhớ của {name}…",
+    "done": "Đã tạo tệp kết xuất bộ nhớ của {name}",
+    "failed": "Không thể tạo tệp kết xuất bộ nhớ của {name}. {error}",
+    "error": {
+      "accessDenied": "Bị từ chối truy cập vào {name}. Hãy chạy Argus với quyền quản trị để tạo tệp kết xuất bộ nhớ.",
+      "accessDeniedPrivileged": "{name} được Windows bảo vệ nên không thể tạo tệp kết xuất bộ nhớ.",
+      "refused": "Không thể tạo tệp kết xuất bộ nhớ cho {name}."
+    }
+  },
+  "debug": {
+    "title": "Gỡ lỗi {name}?",
+    "body": "{debugger} sẽ gắn vào PID {pid}. Tiến trình có thể tạm dừng trong khi gỡ lỗi và thoát khi kết thúc gỡ lỗi; dữ liệu chưa lưu sẽ bị mất.",
+    "started": "Đã khởi chạy {debugger} cho {name}.",
+    "failed": "Không thể gỡ lỗi {name}. {error}",
+    "error": {
+      "accessDenied": "Bị từ chối truy cập vào {name}. Hãy chạy Argus với quyền quản trị để gỡ lỗi.",
+      "accessDeniedPrivileged": "{name} được Windows bảo vệ nên không thể gỡ lỗi.",
+      "refused": "Không thể gỡ lỗi {name}: khi tiến trình tạm dừng, màn hình hoặc Argus sẽ ngừng phản hồi.",
+      "critical": "{name} là tiến trình hệ thống quan trọng. Nếu thoát khi kết thúc gỡ lỗi, Windows sẽ gặp sự cố nên thao tác đã bị chặn.",
+      "criticalityUnknown": "Không thể kiểm tra {name} có phải tiến trình hệ thống quan trọng hay không. Thao tác gỡ lỗi đã bị chặn."
+    }
+  },
+  "selection": {
+    "end": {
+      "title": "Kết thúc {count} tiến trình đã chọn?",
+      "body": "Bao gồm {names}. Dữ liệu chưa lưu sẽ bị mất.",
+      "done": "Đã kết thúc {count} tiến trình."
+    },
+    "suspend": {
+      "title": "Tạm dừng {count} tiến trình đã chọn?",
+      "body": "Bao gồm {names}. Các tiến trình này sẽ ngừng chạy cho đến khi tiếp tục; cửa sổ của chúng sẽ ngừng phản hồi và kết nối mạng có thể bị ngắt.",
+      "on": {
+        "failed": "Không thể tạm dừng các tiến trình đã chọn. {error}",
+        "done": "Đã tạm dừng {count} tiến trình."
+      },
+      "off": {
+        "failed": "Không thể tiếp tục các tiến trình đã chọn. {error}",
+        "done": "Đã tiếp tục {count} tiến trình."
+      }
+    },
+    "priority": {
+      "confirmTitle": "Đặt {count} tiến trình đã chọn ở mức ưu tiên Thời gian thực?",
+      "failed": "Không thể thay đổi mức ưu tiên của các tiến trình đã chọn. {error}",
+      "done": "Mức ưu tiên của {count} tiến trình đã được đặt thành “{priority}”."
+    },
+    "ioPriority": {
+      "failed": "Không thể thay đổi mức ưu tiên I/O của các tiến trình đã chọn. {error}",
+      "done": "Mức ưu tiên I/O của {count} tiến trình đã được đặt thành “{priority}”."
+    },
+    "memoryPriority": {
+      "failed": "Không thể thay đổi mức ưu tiên bộ nhớ của các tiến trình đã chọn. {error}",
+      "done": "Mức ưu tiên bộ nhớ của {count} tiến trình đã được đặt thành “{priority}”."
+    },
+    "cpuSets": {
+      "failed": "Không thể thay đổi nhân CPU của các tiến trình đã chọn. {error}",
+      "done": "Nhân CPU mặc định của {count} tiến trình đã được đặt thành “{priority}”."
+    },
+    "efficiency": {
+      "on": {
+        "failed": "Không thể bật Chế độ tiết kiệm cho các tiến trình đã chọn. {error}",
+        "done": "Đã bật Chế độ tiết kiệm cho {count} tiến trình."
+      },
+      "off": {
+        "failed": "Không thể tắt Chế độ tiết kiệm cho các tiến trình đã chọn. {error}",
+        "done": "Đã tắt Chế độ tiết kiệm cho {count} tiến trình."
+      }
+    }
+  },
+  "window": {
+    "failed": "Không thể điều khiển cửa sổ của {name}. {error}",
+    "error": {
+      "accessDenied": "Bị từ chối truy cập. Hãy chạy Argus với quyền quản trị và thử lại.",
+      "accessDeniedPrivileged": "Cửa sổ đã từ chối thao tác ngay cả khi có quyền quản trị.",
+      "windowRejected": "Cửa sổ đã từ chối thao tác.",
+      "notFound": "Cửa sổ đã đóng hoặc tiến trình đã thoát.",
+      "refused": "Argus không cho phép điều khiển cửa sổ này."
+    }
+  },
+  "error": {
+    "accessDenied": "Bị từ chối truy cập. Hãy bật dịch vụ đặc quyền trong Cài đặt hoặc chạy Argus với quyền quản trị.",
+    "accessDeniedPrivileged": "Windows đã từ chối thao tác ngay cả khi có quyền quản trị. Windows hoặc phần mềm bảo mật có thể đang bảo vệ tiến trình này.",
+    "serviceOutdated": "Bị từ chối truy cập. Phiên bản dịch vụ đặc quyền không tương thích; hãy cập nhật dịch vụ và thử lại.",
+    "refused": "Argus không cho phép thực hiện thao tác này trên tiến trình này.",
+    "notFound": "Tiến trình đã thoát.",
+    "notFoundNamed": "{name} đã thoát."
+  }
+}

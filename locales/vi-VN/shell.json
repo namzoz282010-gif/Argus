@@ -1,0 +1,113 @@
+{
+  "loadingProcesses": "Đang đọc tiến trình…",
+  "nav": {
+    "expand": "Mở rộng thanh điều hướng",
+    "collapse": "Thu gọn thanh điều hướng",
+    "resize": "Đổi kích thước thanh điều hướng"
+  },
+  "page": {
+    "processes": "Tiến trình",
+    "performance": "Hiệu năng",
+    "services": "Dịch vụ",
+    "startup": "Khởi động",
+    "network": "Kết nối",
+    "history": "Lịch sử",
+    "components": "Thành phần",
+    "settings": "Cài đặt",
+    "about": "Giới thiệu"
+  },
+  "pageTitle": "{page} (Ctrl+{key})",
+  "elevation": {
+    "admin": "Quản trị viên",
+    "service": "Dịch vụ đặc quyền",
+    "standard": "Người dùng chuẩn"
+  },
+  "interval": {
+    "label": "Tốc độ làm mới",
+    "option": "Mỗi {seconds} giây"
+  },
+  "background": {
+    "notice": {
+      "minimized": "Khi cửa sổ được thu nhỏ, Argus làm mới mỗi {to} giây thay vì mỗi {from} giây để tiết kiệm tài nguyên.",
+      "tray": "Khi Argus nằm ở khay hệ thống, ứng dụng làm mới mỗi {to} giây thay vì mỗi {from} giây để tiết kiệm tài nguyên.",
+      "adjust": "Điều chỉnh",
+      "quiet": "Không nhắc lại"
+    }
+  },
+  "pause": "Tạm dừng cập nhật",
+  "resume": "Tiếp tục cập nhật",
+  "window": {
+    "onTop": "Luôn ở trên cùng",
+    "onTopOff": "Tắt luôn ở trên cùng"
+  },
+  "more": {
+    "label": "Thao tác khác",
+    "runTask": "Chạy tác vụ mới…",
+    "fileLock": "Tìm tiến trình đang dùng tệp…",
+    "fileLockDetail": "Hoặc thả tệp",
+    "exportCsv": "Xuất trang hiện tại ra CSV…",
+    "csvFile": "Tệp CSV",
+    "csvSaved": "Đã xuất tệp CSV.",
+    "csvFailed": "Không thể lưu tệp CSV. Hãy kiểm tra thư mục có quyền ghi và tệp không đang được sử dụng.",
+    "csvRows": "{count} hàng"
+  },
+  "details": {
+    "label": "Ngăn chi tiết",
+    "mode": {
+      "open": "Luôn hiện",
+      "auto": "Hiện khi chọn tiến trình",
+      "closed": "Ẩn"
+    },
+    "current": "Ngăn chi tiết: {mode}",
+    "next": "Nhấp để chuyển sang “{mode}”; nhấp chuột phải để chọn"
+  },
+  "search": {
+    "processes": "Tìm tên, PID, đường dẫn hoặc dịch vụ",
+    "short": "Tìm kiếm",
+    "clear": "Xóa tìm kiếm"
+  },
+  "viewMode": {
+    "apps": {
+      "label": "Ứng dụng"
+    },
+    "tree": {
+      "label": "Dạng cây"
+    },
+    "list": {
+      "label": "Danh sách"
+    }
+  },
+  "status": {
+    "threads": "Luồng",
+    "handles": "Handle",
+    "cached": "Bộ nhớ đệm",
+    "pagedPool": "Vùng phân trang",
+    "uptime": "Thời gian chạy",
+    "orderHeld": "Tạm dừng sắp xếp",
+    "orderHeldHint": "Con trỏ đang ở trên danh sách tiến trình: các hàng giữ nguyên vị trí trong khi số liệu cập nhật, và sẽ sắp xếp lại khi con trỏ rời khỏi danh sách.",
+    "paused": "Đã tạm dừng cập nhật",
+    "holdHint": "Giữ Ctrl trên trang Tiến trình hoặc Hiệu năng để tạm dừng nhanh",
+    "interval": "Cập nhật mỗi {seconds} giây",
+    "version": "v{version}",
+    "versionHint": "Argus {version} · {build}\nNhấp để xem có gì mới trong phiên bản này; nhấp chuột phải để sao chép số phiên bản"
+  },
+  "star": {
+    "title": "Gắn sao Argus trên GitHub",
+    "body": "Argus miễn phí và mã nguồn mở. Một ngôi sao trên GitHub giúp nhiều người biết đến và duy trì quá trình phát triển.",
+    "open": "Gắn sao trên GitHub",
+    "quiet": "Không nhắc lại",
+    "off": "Đã tắt lời nhắc gắn sao. Bạn có thể bật lại trong Cài đặt.",
+    "settings": "Mở Cài đặt"
+  },
+  "portable": {
+    "title": "Đây là bản di động",
+    "body": "Bản di động không có cập nhật trong ứng dụng, lối tắt trong menu Start hay mục gỡ cài đặt trên Windows. Nếu bạn bật dịch vụ đặc quyền, khởi động với quyền quản trị viên hoặc thay thế Trình quản lý tác vụ, hãy dọn sạch trong Cài đặt trước khi xóa tệp thực thi; nên dùng trình cài đặt cho sử dụng hằng ngày (cài đặt và lịch sử vẫn được giữ nguyên).",
+    "website": "Tải từ trang web",
+    "github": "Tải từ GitHub"
+  },
+  "pickWindow": {
+    "label": "Tìm tiến trình của cửa sổ",
+    "hint": "Nhấn và kéo lên một cửa sổ, rồi thả ra để định vị tiến trình của nó",
+    "dragNotice": "Nhấn và kéo tâm ngắm lên cửa sổ đích, rồi thả ra để định vị tiến trình của nó."
+  }
+}

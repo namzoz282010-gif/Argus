@@ -1,0 +1,493 @@
+{
+  "sections": {
+    "tray": "Khay hệ thống",
+    "desktop": "Thanh theo dõi màn hình nền",
+    "taskbar": "Thanh theo dõi taskbar",
+    "thresholds": "Ngưỡng cảnh báo",
+    "planned": "Thành phần khác"
+  },
+  "tray": {
+    "icon": {
+      "title": "Biểu tượng khay hệ thống",
+      "desc": "Mọi kiểu trừ Biểu tượng ứng dụng đều hiện mức dùng CPU trực tiếp. Xu hướng, Tỷ lệ và Số đổi màu theo dòng CPU trong mục Ngưỡng cảnh báo; Runner đổi màu theo mức dùng bộ nhớ: vàng từ 70%, đỏ từ 90%.",
+      "logo": "Biểu tượng ứng dụng",
+      "load": "Xu hướng",
+      "share": "Tỷ lệ",
+      "number": "Số",
+      "runner": "Runner"
+    },
+    "card": {
+      "title": "Thẻ nổi khi di chuột",
+      "desc": "Hiện chỉ số CPU, bộ nhớ, GPU và mạng trực tiếp khi di chuột lên biểu tượng khay hệ thống. Khi tắt, chú thích mặc định của hệ thống sẽ hiển thị."
+    },
+    "menu": {
+      "title": "Nhấp chuột phải biểu tượng khay",
+      "desc": "Bảng nhanh hiện chỉ số trực tiếp, tiến trình bận nhất và các thao tác thường dùng; menu chỉ liệt kê các thao tác thường dùng.",
+      "panel": "Bảng nhanh",
+      "menu": "Menu"
+    },
+    "moved": {
+      "title": "Khay hệ thống và thành phần",
+      "desc": "Biểu tượng khay, bảng nhanh, hành vi khi đóng cửa sổ và tốc độ làm mới ở khay hệ thống.",
+      "open": "Mở Thành phần"
+    },
+    "show": {
+      "title": "Hiển thị biểu tượng khay",
+      "desc": "Khi tắt, Argus vẫn chạy nền; việc lấy mẫu, ghi lịch sử và áp dụng quy tắc vẫn tiếp tục.",
+      "onlyRelaunch": "Phím tắt toàn cục, thanh theo dõi taskbar và thanh theo dõi màn hình nền đều đang tắt: sau khi đóng cửa sổ, chỉ có thể mở lại bằng cách chạy Argus lần nữa."
+    },
+    "hide": {
+      "title": "Ẩn biểu tượng khay?",
+      "confirm": "Ẩn biểu tượng",
+      "body": "Sau khi ẩn, mở lại cửa sổ bằng cách khởi chạy lại Argus. Việc lấy mẫu nền và quy tắc vẫn chạy bình thường.",
+      "toast": "Đã ẩn biểu tượng khay. Bạn có thể hiện lại bất cứ lúc nào ở trang Thành phần."
+    }
+  },
+  "metrics": {
+    "title": "Chỉ số hiển thị",
+    "desc": "Kéo danh mục hoặc chỉ số để đổi thứ tự. Khi có nhiều GPU, ổ đĩa hoặc bộ điều hợp mạng, bạn có thể chọn chỉ số cho từng thiết bị.",
+    "taskbarDesc": "Kéo danh mục hoặc chỉ số để sắp xếp lại; di chuột lên chỉ số đã chọn để đổi tên hoặc hoán đổi vị trí đọc/ghi.",
+    "group": {
+      "cpu": "CPU",
+      "memory": "Bộ nhớ",
+      "gpu": "GPU",
+      "disk": "Đĩa",
+      "network": "Mạng",
+      "board": "Bo mạch chủ",
+      "other": "Khác"
+    },
+    "all": {
+      "disk": "Hiển thị đĩa thông minh",
+      "diskDetail": "Tổng tốc độ, hoạt động & nhiệt độ cao nhất",
+      "network": "Tất cả bộ điều hợp mạng",
+      "networkDetail": "Tổng tốc độ",
+      "board": "Tất cả quạt bo mạch chủ",
+      "boardDetail": "Tốc độ cao nhất"
+    },
+    "gpuMemory": "{memory} riêng",
+    "gpuMain": "{memory} · GPU mặc định",
+    "diskNumber": "Đĩa {index}",
+    "absent": "Chưa kết nối"
+  },
+  "metric": {
+    "cpu": {
+      "name": "CPU",
+      "short": "CPU",
+      "option": "Mức sử dụng",
+      "tag": "Tải"
+    },
+    "cpuTemperature": {
+      "name": "Nhiệt độ CPU",
+      "short": "CPU",
+      "option": "Nhiệt độ",
+      "tag": "Nhiệt"
+    },
+    "cpuClock": {
+      "name": "Xung nhịp CPU",
+      "short": "CPU",
+      "option": "Xung nhịp",
+      "tag": "Xung"
+    },
+    "cpuPower": {
+      "name": "Công suất CPU",
+      "short": "CPU",
+      "option": "Công suất",
+      "tag": "Điện"
+    },
+    "memory": {
+      "name": "Bộ nhớ",
+      "short": "RAM",
+      "option": "Phần trăm"
+    },
+    "memoryUsed": {
+      "name": "Bộ nhớ đang dùng",
+      "short": "RAM",
+      "option": "Đang dùng"
+    },
+    "gpu": {
+      "name": "GPU",
+      "short": "GPU",
+      "option": "Mức sử dụng",
+      "tag": "Tải"
+    },
+    "gpuTemperature": {
+      "name": "Nhiệt độ GPU",
+      "short": "GPU",
+      "option": "Nhiệt độ",
+      "tag": "Nhiệt"
+    },
+    "gpuMemory": {
+      "name": "Bộ nhớ GPU",
+      "short": "VRAM",
+      "option": "Bộ nhớ",
+      "tag": "VRAM"
+    },
+    "gpuClock": {
+      "name": "Xung nhịp GPU",
+      "short": "GPU",
+      "option": "Xung nhịp",
+      "tag": "Xung"
+    },
+    "gpuPower": {
+      "name": "Công suất GPU",
+      "short": "GPU",
+      "option": "Công suất",
+      "tag": "Điện"
+    },
+    "gpuFan": {
+      "name": "Quạt GPU",
+      "short": "Quạt",
+      "option": "Quạt",
+      "tag": "Quạt"
+    },
+    "disk": {
+      "name": "Đĩa",
+      "option": "Đọc và ghi"
+    },
+    "diskActive": {
+      "name": "Thời gian hoạt động đĩa",
+      "short": "Đĩa",
+      "option": "Thời gian hoạt động"
+    },
+    "diskTemperature": {
+      "name": "Nhiệt độ đĩa",
+      "short": "Đĩa",
+      "option": "Nhiệt độ"
+    },
+    "network": {
+      "name": "Mạng",
+      "option": "Nhận và gửi"
+    },
+    "battery": {
+      "name": "Pin",
+      "short": "Pin",
+      "option": "Mức pin",
+      "tag": "Pin"
+    },
+    "batteryPower": {
+      "name": "Công suất pin",
+      "short": "Pin",
+      "option": "Công suất pin",
+      "tag": "Điện"
+    },
+    "uptime": {
+      "name": "Thời gian chạy",
+      "short": "Chạy",
+      "option": "Thời gian chạy"
+    },
+    "read": "Đ",
+    "write": "G",
+    "onDevice": "{device} {metric}",
+    "gpuHotspot": {
+      "name": "Nhiệt độ điểm nóng GPU",
+      "short": "Điểm nóng",
+      "option": "Điểm nóng",
+      "tag": "Điểm nóng"
+    },
+    "gpuMemoryTemperature": {
+      "name": "Nhiệt độ VRAM",
+      "short": "VRAM",
+      "option": "Nhiệt độ VRAM",
+      "tag": "Nhiệt VRAM"
+    },
+    "memoryTemperature": {
+      "name": "Nhiệt độ bộ nhớ",
+      "short": "RAM",
+      "option": "Nhiệt độ"
+    },
+    "boardFan": {
+      "name": "Quạt bo mạch chủ",
+      "numbered": "Quạt {index}",
+      "short": "Quạt",
+      "option": "Quạt"
+    }
+  },
+  "desktop": {
+    "title": "Thanh theo dõi màn hình nền",
+    "desc": "Hiện các chỉ số đã chọn trong một cửa sổ nhỏ trên màn hình nền. Nhấp đúp để mở Argus, hoặc nhấp chuột phải để mở menu.",
+    "color": {
+      "title": "Màu giá trị",
+      "desc": "Màu giá trị ở trạng thái bình thường; đổi màu theo ngưỡng khi vượt mức.",
+      "default": "Đơn sắc",
+      "custom": "Tùy chỉnh",
+      "pick": "Màu"
+    },
+    "layout": {
+      "title": "Bố cục",
+      "desc": "Bảng xếp các nhóm thiết bị theo chiều dọc; dải xếp ngang và tự xuống dòng khi hết chỗ.",
+      "panel": "Bảng",
+      "strip": "Dải"
+    },
+    "style": {
+      "title": "Kiểu hiển thị",
+      "list": "Danh sách",
+      "curves": "Đường cong",
+      "gauges": "Đồng hồ đo"
+    },
+    "grouping": {
+      "title": "Phân nhóm",
+      "desc": "Cách kiểu Danh sách và Đường cong tách biệt chỉ số của từng thiết bị.",
+      "cards": "Thẻ",
+      "stripes": "Dải màu",
+      "rules": "Đường kẻ"
+    },
+    "topmost": {
+      "title": "Luôn trên cùng"
+    },
+    "locked": {
+      "title": "Khóa vị trí"
+    },
+    "clickThrough": {
+      "title": "Bấm xuyên qua",
+      "desc": "Thao tác nhấp và kéo sẽ đi thẳng xuống cửa sổ bên dưới. Khi đã bật, chỉ có thể tắt lại tại trang này."
+    },
+    "opacity": {
+      "title": "Độ mờ đục"
+    },
+    "menu": {
+      "open": "Mở Argus",
+      "topmost": "Luôn trên cùng",
+      "locked": "Khóa vị trí",
+      "settings": "Cài đặt thành phần…",
+      "hide": "Tắt thanh theo dõi màn hình nền",
+      "look": "Bố cục",
+      "list": "Bảng danh sách",
+      "curves": "Bảng đường cong",
+      "gauges": "Bảng đồng hồ đo",
+      "strip": "Dải"
+    }
+  },
+  "taskbar": {
+    "title": "Thanh theo dõi taskbar",
+    "desc": "Hiện các chỉ số đã chọn trên taskbar. Nhấp để hiện/ẩn cửa sổ; nhấp chuột phải để mở bảng đổi kiểu và chỉ số hiển thị.",
+    "place": {
+      "title": "Vị trí",
+      "desc": "“Bên trái” tương ứng với phía trên đối với taskbar dọc. Khi các nút taskbar gốc Windows 11 căn trái, thanh theo dõi vẫn hiện cạnh khay hệ thống.",
+      "tray": "Cạnh khay hệ thống",
+      "start": "Bên trái"
+    },
+    "display": {
+      "title": "Màn hình",
+      "desc": "Khi màn hình đã chọn bị ngắt kết nối hoặc không hiện taskbar, thanh theo dõi sẽ chuyển sang màn hình chính.",
+      "primary": "Màn hình chính",
+      "item": "{name} ({width} × {height})",
+      "unnamed": "Màn hình {index}",
+      "absent": "Màn hình đã ngắt kết nối"
+    },
+    "style": {
+      "title": "Kiểu hiển thị",
+      "desc": "Đường cong, viên thuốc và số lớn cần đủ chỗ cho hai dòng chữ; trên taskbar thấp hơn sẽ hiển thị dạng nhãn.",
+      "labels": "Nhãn",
+      "curves": "Đường cong",
+      "capsules": "Viên thuốc",
+      "figures": "Số lớn"
+    },
+    "panel": {
+      "settings": "Cài đặt thành phần…",
+      "adjust": "Điều chỉnh vị trí",
+      "hide": "Tắt thanh theo dõi taskbar"
+    },
+    "rows": {
+      "title": "Số dòng",
+      "desc": "Sắp xếp nhãn thành hai dòng hoặc một dòng trên taskbar ngang; taskbar thấp luôn dùng một dòng.",
+      "two": "Hai dòng",
+      "one": "Một dòng"
+    },
+    "color": {
+      "title": "Màu giá trị",
+      "desc": "Màu giá trị ở trạng thái bình thường; đổi màu theo ngưỡng khi vượt mức.",
+      "ink": "Đơn sắc",
+      "tone": "Có màu",
+      "custom": "Tùy chỉnh",
+      "pick": "Màu"
+    },
+    "labelColor": {
+      "title": "Màu nhãn",
+      "desc": "Chỉ áp dụng cho nhãn thiết bị (CPU, RAM, GPU,…); không bị ảnh hưởng bởi ngưỡng cảnh báo.",
+      "system": "Đơn sắc",
+      "device": "Có màu",
+      "custom": "Tùy chỉnh",
+      "pick": "Màu"
+    },
+    "size": {
+      "title": "Cỡ chữ",
+      "small": "Nhỏ",
+      "medium": "Vừa",
+      "large": "Lớn"
+    },
+    "opacity": {
+      "title": "Độ mờ đục",
+      "desc": "Độ mờ đục của chữ và ô chỉ số. Cửa sổ không vẽ nền nên taskbar luôn nhìn xuyên qua."
+    },
+    "format": {
+      "title": "Định dạng số",
+      "standard": {
+        "title": "Chuẩn",
+        "desc": "Giống thanh theo dõi màn hình nền"
+      },
+      "compact": {
+        "title": "Thu gọn",
+        "desc": "Tốc độ rút gọn theo chữ cái đầu của đơn vị"
+      },
+      "steady": {
+        "title": "Ổn định",
+        "desc": "Trung bình của 3 mẫu gần nhất"
+      },
+      "custom": "Tùy chỉnh",
+      "unfold": "Hiện tùy chọn",
+      "fold": "Ẩn tùy chọn",
+      "brief": {
+        "title": "Kiểu tốc độ",
+        "desc": "Tốc độ rút gọn bỏ B và /s, chỉ giữ lại chữ cái đầu của đơn vị."
+      },
+      "megabytes": {
+        "title": "Đơn vị tốc độ nhỏ nhất",
+        "desc": "Khi chọn {unit}, tốc độ dưới 1 {unit} cũng được hiện theo {unit}.",
+        "auto": "Tự động"
+      },
+      "decimals": {
+        "title": "Số lẻ thập phân",
+        "desc": "Số chữ số thập phân của phần trăm, nhiệt độ và tốc độ; Tự động giống màn hình nền.",
+        "auto": "Tự động",
+        "none": "0",
+        "one": "1"
+      },
+      "percent": {
+        "title": "Dấu phần trăm",
+        "show": "Hiện",
+        "hide": "Ẩn"
+      },
+      "average": {
+        "title": "Làm mượt",
+        "desc": "Hiện trung bình của các mẫu gần nhất; không ảnh hưởng lấy mẫu, ngưỡng và lịch sử.",
+        "off": "Tắt",
+        "two": "Trung bình 2 mẫu",
+        "three": "Trung bình 3 mẫu"
+      },
+      "summary": {
+        "brief": "Tốc độ rút gọn",
+        "megabytes": "Ít nhất {unit}",
+        "whole": "Số nguyên",
+        "tenths": "1 số lẻ",
+        "bare": "Ẩn dấu %"
+      }
+    },
+    "name": {
+      "open": "Đổi tên trên taskbar",
+      "label": "Tên trên taskbar",
+      "hint": "Chỉ dùng cho thanh theo dõi taskbar, tối đa {max} ký tự. Để trống để dùng tên mặc định.",
+      "preview": "Xem trước taskbar",
+      "reset": "Khôi phục tên mặc định",
+      "shown": "“{name}”"
+    },
+    "cut": {
+      "title": "Không đủ chỗ trên taskbar cho {count} chỉ số nữa",
+      "hint": "Nhấp chuột phải để sắp xếp lại hoặc gỡ bớt chỉ số",
+      "note": "Không đủ chỗ trên taskbar: {count} chỉ số nét đứt đang bị ẩn",
+      "tag": "Đang ẩn"
+    },
+    "detail": {
+      "stat": {
+        "temperature": "Nhiệt độ",
+        "clock": "Xung nhịp",
+        "power": "Công suất",
+        "used": "Đang dùng",
+        "available": "Khả dụng",
+        "committed": "Đã cấp phát",
+        "memory": "Bộ nhớ",
+        "read": "Đọc",
+        "write": "Ghi",
+        "connection": "Kết nối",
+        "kind": "Loại",
+        "link": "Tốc độ liên kết"
+      },
+      "received": "Đã nhận",
+      "sent": "Đã gửi",
+      "busiestDisk": "Bận nhất: {disk}",
+      "rest": "{count} tiến trình khác",
+      "idle": "Không có tiến trình nào đang dùng",
+      "allDiskRates": "Tốc độ ứng dụng là tổng trên mọi ổ đĩa.",
+      "allNetworkRates": "Tốc độ ứng dụng là tổng trên mọi bộ điều hợp mạng.",
+      "networkUnavailable": "Không có dữ liệu lưu lượng mạng theo tiến trình.",
+      "more": "Thêm thao tác",
+      "performance": "Mở trong Hiệu năng",
+      "history": "Xem lịch sử"
+    },
+    "swap": {
+      "label": "Hoán đổi thứ tự",
+      "undo": "Khôi phục thứ tự mặc định"
+    },
+    "font": {
+      "title": "Phông chữ",
+      "unsuitable": "Phông chữ {name} không hiển thị được các chỉ số. Đang dùng phông chữ mặc định."
+    },
+    "fontWeight": {
+      "title": "Độ đậm phông chữ",
+      "desc": "Chuẩn dùng nhãn thường và giá trị đậm vừa; Đậm in đậm toàn bộ chữ trên thanh theo dõi.",
+      "standard": "Chuẩn",
+      "bold": "Đậm"
+    },
+    "offset": {
+      "title": "Khoảng dịch",
+      "trayDesc": "Khoảng cách tính từ khay hệ thống (ở tỷ lệ 100%) để chừa chỗ cho các tiện ích taskbar khác.",
+      "startDesc": "Khoảng cách tính từ cạnh trái taskbar (ở tỷ lệ 100%) để chừa chỗ cho các tiện ích khác.",
+      "topDesc": "Khoảng cách tính từ cạnh trên taskbar (ở tỷ lệ 100%) để chừa chỗ cho các tiện ích khác.",
+      "unit": "px",
+      "pixels": "Pixel",
+      "reset": "Khôi phục mặc định",
+      "roomLeft": "Còn {count} px sang trái trước khi ẩn chỉ số (vạch đánh dấu vị trí xa nhất còn đủ chỗ).",
+      "roomRight": "Còn {count} px sang phải trước khi ẩn chỉ số (vạch đánh dấu vị trí xa nhất còn đủ chỗ).",
+      "roomUp": "Còn {count} px lên trên trước khi ẩn chỉ số (vạch đánh dấu vị trí xa nhất còn đủ chỗ).",
+      "roomDown": "Còn {count} px xuống dưới trước khi ẩn chỉ số (vạch đánh dấu vị trí xa nhất còn đủ chỗ).",
+      "farthest": "Đang ở vị trí xa nhất vẫn hiển thị đủ mọi chỉ số.",
+      "cut": "Không đủ chỗ: {count} chỉ số bị ẩn (+{count}).",
+      "unknown": "Khi thanh theo dõi taskbar hiển thị, vị trí xa nhất còn đủ chỗ cho mọi chỉ số sẽ được đánh dấu tại đây."
+    },
+    "adjust": {
+      "title": "Điều chỉnh vị trí thanh theo dõi taskbar",
+      "fromTray": "Cách khay hệ thống",
+      "fromStart": "Cách cạnh trái taskbar",
+      "fromTop": "Cách cạnh trên taskbar",
+      "hint": "Kéo thanh theo dõi để di chuyển; nó sẽ tự hít vào cạnh và vị trí xa nhất còn hiện đủ chỉ số. Nhấp ra ngoài để hoàn tất.",
+      "done": "Xong"
+    }
+  },
+  "planned": {
+    "state": "Đang lên kế hoạch",
+    "lookout": {
+      "title": "Đài quan sát",
+      "desc": "Chỉ số trực tiếp và thông báo trong một thanh viên thuốc ở phía trên màn hình."
+    }
+  },
+  "panel": {
+    "label": "Bảng nhanh Argus",
+    "open": "Mở Argus",
+    "busiest": "Bận nhất",
+    "update": "Đã có phiên bản {version}",
+    "updateHint": "Xem thay đổi và cài đặt",
+    "install": "Cập nhật",
+    "settings": "Cài đặt khay",
+    "quit": "Thoát Argus"
+  },
+  "card": {
+    "click": "Nhấp: hiện hoặc ẩn cửa sổ",
+    "rightPanel": "Nhấp chuột phải: mở bảng nhanh",
+    "rightMenu": "Nhấp chuột phải: mở menu",
+    "update": "Phiên bản {version}"
+  },
+  "thresholds": {
+    "title": "Cao và nguy cấp",
+    "desc": "Dùng chung cho thanh theo dõi màn hình nền và taskbar; biểu tượng khay theo dòng mức dùng CPU (trừ Runner). Giá trị chuyển vàng ở mức Cao và đỏ ở mức Nguy cấp; Duy trì quy định thời gian tối thiểu vượt ngưỡng trước khi đổi màu.",
+    "reading": "Chỉ số",
+    "now": "Hiện tại",
+    "high": "Cao",
+    "critical": "Nguy cấp",
+    "hold": "Duy trì",
+    "atOnce": "Ngay lập tức",
+    "seconds": "{seconds} giây",
+    "reported": "Tự động",
+    "reset": "Khôi phục mặc định",
+    "resetAll": "Khôi phục tất cả mặc định",
+    "note": "Nhiệt độ đĩa mặc định theo ngưỡng cảnh báo của ổ (hoặc 70 °C); pin chỉ áp dụng khi đang dùng pin."
+  }
+}
